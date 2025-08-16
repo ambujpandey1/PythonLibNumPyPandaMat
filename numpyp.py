@@ -1,0 +1,40 @@
+import numpy as np 
+# a=np.array([1,2,3,4])
+# print(type(a))
+# b=np.array((1,2,3,4,56))
+# print(type(b))
+# x=np.zeros((3,4))
+# print(x)
+# y=np.ones((3,4),dtype=np.int16)
+# print(y)
+# x=np.full((3,4),123)
+# print(x)
+# x=np.linspace(0,3,6)
+# print(x)
+# x=np.random.rand(3,4)
+# print(x)
+# x=np.empty((3,4))
+# print(x)
+# print(x.dtype)
+# print(x.shape)
+# print(x.size)
+# print(x.ndim)
+# print(x.itemsize)
+# x = np.arange(1, 5)
+# print(x)
+# print(x.itemsize)
+# x=np.arange(6)
+# print(x)
+# print(x.reshape(2,3))
+# print(x)
+
+
+x=np.array([1,2,3,4,5,6])
+print(x[3:5])
+print(x[1::2])
+print(x[::-1])
+x[1:3]=-55
+print(x)
+
+
+
